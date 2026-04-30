@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 3D BACKGROUND -->
+<div id="three-bg"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">RG.</div>
+
+  <div class="nav-center">
+    <a href="#about" onclick="scrollToAbout(); return false;">ABOUT</a>
+   <a href="#work" onclick="scrollToWork(); return false;">WORK</a>
+   <a href="#timeline" onclick="scrollToTimeline(); return false;">TIMELINE</a>
+    <a href="#hobbies" onclick="scrollToHobbies(); return false;">HOBBIES</a>
+    <a href="#contact" onclick="scrollToContact(); return false;">CONTACT</a>
+  </div>
+  
+<div class="email" onclick="copyEmail()">
+  rijitghosh2004@gmail.com
+</div>
+</nav>
+<div class="profile-section">
+
+  <!-- AVATAR -->
+  <div class="avatar">
+    <img src="your-image.png" alt="Rijit">
+  </div>
+
+  <!-- NAME -->
+  <h1 class="name">Rijit Ghosh</h1>
+
+  <!-- SUBTEXT -->
+  <p class="subtitle">B.tech CSE Student , UEM Jaipur.</p>
+
+  <!-- SKILLS -->
+  <div class="skills">
+    <span>C</span>
+    <span>Py</span>
+    <span>JS</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>*</span>
+    <span>Node</span>
+    <span>Ex</span>
+    <span>MDB</span>
+    <span>SQL</span>
+    <span>AWS</span>
+    <span>CV</span>
+    <span>ML</span>
+    <span>Git</span>
+  </div>
+
+  <!-- ✅ MUSIC SECTION NOW INSIDE -->
+<div class="music-section">
+
+  <p class="music-label">
+    <i class="fas fa-music"></i> Listening to
+  </p>
+
+  <div class="music-card">
+
+    <div class="music-left">
+      <div class="music-icon">
+        <i class="fas fa-music"></i>
+      </div>
+
+      <div>
+        <h4>Sunflower</h4>
+        <span>Swae Lee</span>
+      </div>
+    </div>
+
+    <div class="music-controls">
+      <button id="playBtn"><i class="fas fa-play"></i></button>
+    </div>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-container">
+      <span id="currentTime">0:00</span>
+
+      <div class="progress-bar">
+        <div class="progress"></div>
+      </div>
+
+      <span id="duration">0:00</span>
+    </div>
+
+  </div>
+
+  <audio id="music">
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+</div>
+
+</div>
+
+<!-- TEXT -->
+<div class="left-text">
+  <p>Hello! I'm</p>
+
+  <h1>
+    <span class="glitch" data-text="Rijit">Rijit 🚀</span><br>
+  </h1>
+</div>
+
+<div class="right-text">
+  <p>A Creative</p>
+
+  <h1 class="glitch" data-text="App Developer">
+    App Developer
+  </h1>
+</div>
+
+<!-- AVATAR -->
+
+
+<!-- SOCIAL -->
+<div class="social">
+  <a href="https://github.com/Ghoshrijit2004" target="_blank">
+    <i class="fab fa-github"></i>
+  </a>
+
+  <a href="https://www.linkedin.com/in/rijit-ghosh-548017287/" target="_blank">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+
+  <a href="https://x.com/r1jit_" target="_blank">
+    <i class="fab fa-x-twitter"></i>
+  </a>
+
+  <a href="https://www.instagram.com/r1jit_/" target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+</div>
+
+<!-- RESUME -->
+<div class="resume">
+  <a href="#">
+    <span>RESUME</span>
+    <i class="fas fa-file-alt"></i>
+  </a>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about" class="section about-section">
+
+<h2 class="about-title">
+
+  My <span class="glitch" data-text="Arsenal">Arsenal</span>
+
+</h2>
+
+<div class="about-container">
+
+  <!-- LEFT -->
+
+  <div class="about-left">
+
+    <div class="about-avatar">
+
+      <img src="only.jpg">
+
+    </div>
+
+    <h3>Rijit Ghosh</h3>
+
+    <p>
+
+ B.Tech CSE student at UEM Jaipur crafting real-time applications, intelligent systems, and immersive user interfaces.
+
+From building chat platforms to exploring machine learning models, I focus on turning ideas into impactful digital experiences.
+
+    </p>
+
+  </div>
+
+  <!-- RIGHT -->
+
+  <div class="about-right">
+
+    <div class="project-slider">
+      
+
+    <div class="project-card active">
+
+  <div class="card-icon blue">
+
+    <i class="fas fa-code"></i>
+
+  </div>
+
+  <h3>Programming</h3>
+
+  <div class="tags">
+
+    <span>C</span>
+
+    <span>Python</span>
+
+    <span>JS</span>
+
+    <span>Dart</span>
+
+    <span>SQL</span>
+
+  </div>
+
+</div>
+
+      <div class="project-card">
+        <div class="card-icon cyan">
+
+    <i class="fas fa-cubes"></i>
+
+  </div>
+
+        <h3>Frameworks</h3>
+
+        <div class="tags"><span>Node.js</span><span>React.js</span><span>Flutter</span></div>
+
+      </div>
+
+      <div class="project-card">
+        <div class="card-icon pink">
+
+    <i class="fas fa-database"></i>
+
+  </div>
+
+        <h3>Databases</h3>
+
+        <div class="tags"><span>MySQL</span><span>MongoDB</span><span>Firebase Realtime DB</span><span>Firestore</span></div>
+
+      </div>
+
+      <div class="project-card">
+        <div class="card-icon green">
+
+    <i class="fas fa-tools"></i>
+
+  </div>
+
+        <h3>Tools</h3>
+
+        <div class="tags"><span>Git</span><span>AWS</span><span>VS Code</span><span>XCODE</span><span>Excel</span></div>
+
+      </div>
+
+      <div class="project-card">
+        <div class="card-icon purple">
+
+    <i class="fas fa-desktop"></i>
+
+  </div>
+
+        <h3>Platforms</h3>
+
+        <div class="tags"><span>Linux</span><span>Windows</span><span>MacOS</span><span>Android Studio</span></div>
+
+      </div>
+
+      <div class="project-card">
+        <div class="card-icon orange">
+
+    <i class="fas fa-brain"></i>
+
+  </div>
+
+        <h3>Extras</h3>
+
+        <div class="tags"><span>AI/ML</span><span>UI/UX Design</span><span>Problem Solving</span></div>
+
+      </div>
+
+    </div>
+    
+
+    <!-- CONTROLS -->
+
+    <div class="project-nav">
+
+      <button onclick="prevAbout()"><i class="fas fa-arrow-left"></i></button>
+
+      <div class="project-progress">
+
+        <div class="line">
+
+          <div class="fill" id="progressFill"></div>
+
+        </div>
+
+        <div class="dots" id="dots">
+
+          <span class="active"></span>
+
+          <span></span>
+
+          <span></span>
+
+          <span></span>
+
+          <span></span>
+
+          <span></span>
+
+        </div>
+
+      </div>
+
+      <button onclick="nextAbout()"><i class="fas fa-arrow-right"></i></button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- ================= TECH STACK ================= -->
+
+<section id="tech" class="tech-section">
+
+  <!-- TITLE -->
+  <h2 class="tech-title">
+    My <span class="glitch" data-text="TechStack">TechStack</span>
+  </h2>
+
+  <!-- TOP BAR -->
+  <div class="tech-top">
+
+    <!-- LEFT TEXT -->
+    <p class="tech-subtext">
+      drag to throw · click to push · scatter to explode
+    </p>
+
+    <!-- RIGHT CONTROLS -->
+    <div class="tech-controls">
+      <button id="rainBtn">🌧 Rain</button>
+      <button id="gravityBtn">🌍 Gravity: OFF</button>
+      <button id="scatterBtn">💥 Scatter</button>
+    </div>
+
+  </div>
+
+  <!-- GLASS -->
+  <div class="tech-glass">
+    <div id="skillsContainer"></div>
+  </div>
+
+  <!-- LEGEND -->
+  <div class="tech-legend">
+    <span class="dot lang"></span> Languages
+    <span class="dot framework"></span> Frameworks
+    <span class="dot db"></span> Databases
+    <span class="dot tool"></span> Dev Tools
+    <span class="dot ai"></span> AI & Data
+  </div>
+
+</section>
+
+<section id="work" class="section work-section">
+
+  <h2 class="work-title">
+  My 
+  <span class="glitch" data-text="Projects">Projects</span>
+</h2>
+
+  <div class="work-container">
+
+    <!-- SLIDES -->
+   <div class="work-card active">
+
+  <div class="work-content">
+
+    <!-- LEFT -->
+
+    <div class="work-left">
+        <span class="work-number">01</span>
+
+      <div class="project-header">
+  <h3>NexusPro</h3>
+
+  <a href="https://github.com/Ghoshrijit2004/Nexuspro"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="github-icon">
+    <i class="fab fa-github"></i>
+  </a>
+</div>
+      <p class="project-category">
+
+    Productivity / Real-Time System
+
+  </p>
+
+      <p>
+
+        NexusPro is a next-generation productivity system crafted to deliver clarity, speed, and seamless interaction—turning complex workflows into effortless experiences.
+      </p>
+      <div class="project-tags">
+
+    <span>Flutter</span>
+
+    <span>Firebase</span>
+
+    <span>Realtime DB</span>
+
+    <span>Push Notification</span>
+
+  </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="work-right">
+
+      <img src="project1.png">
+
+    </div>
+     </div>
+
+    </div>
+
+ 
+<div class="work-card">
+
+  <div class="work-content">
+
+    <div class="work-left">
+      <span class="work-number">02</span>
+
+      <!-- ✅ FIXED HEADER -->
+      <div class="project-header">
+        <h3>Food</h3>
+
+        <a href="https://github.com/Ghoshrijit2004/food_delivery"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="github-icon">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+
+      <p class="project-category">
+        FoodTech / AI-Powered Web Platform
+      </p>
+
+      <p>
+        Smart food delivery platform with table booking, low-cost delivery,
+        and AI-powered price comparison for the best deals.
+      </p>
+
+      <div class="project-tags">
+        <span>Node.js</span>
+        <span>MongoDB</span>
+        <span>AI Integration</span>
+        <span>REST API</span>
+      </div>
+    </div>
+
+    <div class="work-right">
+      <img src="project2.png">
+    </div>
+
+  </div>
+</div>
+  <div class="work-card">
+
+  <div class="work-content">
+
+    <div class="work-left">
+      <span class="work-number">03</span>
+
+      <!-- ✅ FIXED HEADER -->
+      <div class="project-header">
+        <h3>Leaf Detection</h3>
+
+        <a href="https://github.com/your-username/leaf-detection"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="github-icon">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+
+      <p class="project-category">
+        Machine Learning / Computer Vision
+      </p>
+
+      <p>
+        ML model using TensorFlow & CNN for plant disease detection
+        with real-time image classification.
+      </p>
+
+      <div class="project-tags">
+        <span>Python</span>
+        <span>OpenCV</span>
+        <span>CNN</span>
+        <span>TensorFlow</span>
+      </div>
+    </div>
+
+    <div class="work-right">
+      <img src="project3.png">
+    </div>
+
+  </div>
+</div>
+
+    <!-- CONTROLS -->
+<div class="work-controls">
+
+  <button id="workPrev" class="nav-btn">
+    <i class="fas fa-arrow-left"></i>
+  </button>
+
+  <div class="work-progress">
+
+    <div class="line">
+      <div class="fill" id="workFill"></div>
+    </div>
+
+    <div class="dots" id="workDots">
+      <span class="active"></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+
+  <button id="workNext" class="nav-btn">
+    <i class="fas fa-arrow-right"></i>
+  </button>
+
+</div>
+
+</div>
+
+</section>
+<section id="timeline" class="timeline-section">
+
+  <h2 class="tech-title">
+    My <span class="glitch" data-text="Timeline">Timeline</span>
+  </h2>
+
+    <!-- ITEM 1 -->
+  <div class="timeline-card">
+  <h3 class="card-title">Experience</h3>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <span class="date">JAN 2024 - FEB 2026</span>
+      <h4>Event Manager at Atrang UEMJ</h4>
+      <p>
+         Led the planning and execution of multiple large-scale college events at Atrang UEMJ, managing logistics, team coordination, and on-ground operations. 
+
+    Collaborated with cross-functional teams to ensure smooth event flow, handled crowd management, and optimized resource allocation. 
+
+    Developed strong leadership, communication, and problem-solving skills while delivering engaging and well-organized experiences.
+      </p>
+    </div>
+    <div class="timeline-item">
+  <span class="date">AUG 2025 - SEP 2025</span>
+  <h4>Tata Group Intern (Gen AI Powered Data Analytics)</h4>
+  <p>
+    Worked as a Data Analytics Intern at Tata Group, focusing on leveraging Generative AI for data-driven insights and decision-making. 
+    Built intelligent data analysis workflows, explored automation using AI models, and transformed raw datasets into actionable business insights. 
+    Gained hands-on experience in combining data analytics with emerging GenAI technologies to enhance efficiency and predictive capabilities.
+  </p>
+</div>
+
+    <div class="timeline-item">
+      <span class="date">FEB 2026</span>
+      <h4>IStudio Intern (UI/UX Designer)</h4>
+      <p>
+         UI/UX Design Intern at IStudio with hands-on experience in data-driven design. 
+
+  Built dashboards using Tableau and used Excel for data analysis to derive meaningful insights and improve user experience.
+
+</p>
+      </p>
+    </div>
+    
+
+  </div>
+
+</div>
+
+  <!-- EDUCATION -->
+  <div class="timeline-grid">
+
+    <div class="school-card">
+      <img src="school1.jpg">
+      <div class="overlay">
+        <h4>University Of Engineering and Management</h4>
+        <p class="degree">B.Tech Computer Science | CGPA: 8.32</p>
+        <p class="location">Jaipur, Rajasthan (2023 - 2027)</p>
+      </div>
+    </div>
+
+    <div class="school-card">
+      <img src="school2.jpg">
+      <div class="overlay">
+        <h4>Sarada Vidyapith School</h4>
+        <p class="degree">WBCHSE | CGPA: 9.26</p>
+        <p class="location">Kolkata, West Bengal (2021 - 2023)</p>
+      </div>
+    </div>
+
+    <div class="school-card">
+      <img src="school3.jpg">
+      <div class="overlay">
+        <h4>IStudio</h4>
+        <p class="degree">INTERN</p>
+        <p class="location">Work From Home (2026 - 6 months)</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ACHIEVEMENTS -->
+  <div class="timeline-card">
+
+    <h3 class="card-title">Achievements</h3>
+
+    <div class="achievements">
+
+      <div class="achieve-item">
+<div class="icon"><i class="fa-solid fa-trophy"></i></div>
+        <p>3rd in MOOD 2025 Multicity Jaipur (Desi Beats)</p>
+      </div>
+
+      <div class="achieve-item">
+        <div class="icon"><i class="fa-solid fa-bullseye"></i></div>
+        <p>38th in AceHack 4.0 (National Level)</p>
+      </div>
+
+      <div class="achieve-item">
+       <div class="icon"><i class="fa-solid fa-music"></i></div>
+        <p>3rd in MOOD 2025 Multicity Jaipur (Battle of Bands)</p>
+      </div>
+
+      <div class="achieve-item">
+      <div class="icon"><i class="fa-regular fa-star"></i></div>
+        <p>Went to Mumbai and reachedSemi Final in MOOD 2025 Mantra</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<section id="hobbies" class="hobbies-section">
+
+  <h2 class="hobbies-title">
+    My <span class="glitch" data-text="Hobbies">Hobbies</span>
+  </h2>
+
+  <div class="hobbies-grid">
+
+    <!-- Row 1 -->
+    <div class="hobby-card purple">
+      <div class="top"></div>
+      <div class="emoji">♟️</div>
+      <h3>Chess</h3>
+      <p>Love the strategy and deep thinking behind every move. Always up for a game.</p>
+    </div>
+
+    <div class="hobby-card red">
+      <div class="top"></div>
+      <div class="emoji">🎨</div>
+      <h3>Drawing</h3>
+      <p>Love expressing creativity through sketches and digital art. Enjoy bringing ideas to life visually.</p>
+    </div>
+
+    <div class="hobby-card blue">
+      <div class="top"></div>
+      <div class="emoji">🎵</div>
+      <h3>Music</h3>
+      <p>Enjoy listening to classical and electronic music while coding. Beethoven is a favorite.</p>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="hobby-card green">
+      <div class="top"></div>
+      <div class="emoji">🤖</div>
+      <h3>AI Research</h3>
+      <p>Reading about the latest in LLMs, autonomous agents, and the future of AI.</p>
+    </div>
+
+    <div class="hobby-card orange">
+      <div class="top"></div>
+      <div class="emoji">⚡</div>
+      <h3>Building Projects</h3>
+      <p>Love turning ideas into real products — from MVPs to polished tools.</p>
+    </div>
+
+    <div class="hobby-card pink">
+      <div class="top"></div>
+      <div class="emoji">🎬</div>
+      <h3>Anime</h3>
+      <p>Love watching anime to deep storytelling. Always exploring new series and characters.</p>
+    </div>
+
+  </div>
+
+</section>
+<section id="contact" class="contact-section">
+
+  <!-- 🔥 top divider line -->
+  <div class="contact-line"></div>
+
+  <!-- TITLE -->
+  <h2 class="contact-title">
+    Let's <span class="glitch" data-text="connect">connect</span>
+  </h2>
+
+  <!-- CONTACT INFO -->
+  <div class="contact-info">
+
+  <div class="contact-item" onclick="copyCollegeMail()">
+  <i class="fas fa-envelope"></i>
+  rijit.ghosh2023@uem.edu.in
+</div>
+
+    <div class="contact-item">
+      <i class="fa-solid fa-phone"></i>
+      <span>+91 8961688868</span>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <p class="contact-footer">
+    © 2026 RIJIT GHOSH. BUILT WITH REACT & THREE.JS
+  </p>
+
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
